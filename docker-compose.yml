@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.3.0
+    container_name: mysql-demo
+    restart: always
+    ports:
+      - "3308:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: "Sabari@95"
+      MYSQL_DATABASE: ProductServiceDemo
+    volumes:
+      - ./docker/mysql/data:/var/lib/mysql
